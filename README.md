@@ -80,7 +80,13 @@ The dataset was cleaned and standardized before analysis (date formats, null han
 
 ## 📈 Dashboard Preview
 
-> *(Add dashboard screenshot here)*
+<img width="843" height="475" alt="1" src="https://github.com/user-attachments/assets/f44a104a-4c32-4c6c-856e-a682bc89d812" />
+<img width="838" height="481" alt="2" src="https://github.com/user-attachments/assets/8461d931-e0b0-416e-bf26-427fd812067d" />
+<img width="840" height="480" alt="3" src="https://github.com/user-attachments/assets/7495b20f-2fae-4385-83a0-9ab4dba59b28" />
+<img width="845" height="469" alt="4" src="https://github.com/user-attachments/assets/4fbd9e30-111a-47db-b564-68b6cca935e6" />
+<img width="899" height="613" alt="5" src="https://github.com/user-attachments/assets/10d86da1-5ce6-4c00-853c-945a2289e082" />
+<img width="895" height="618" alt="6" src="https://github.com/user-attachments/assets/f47a519b-db89-495a-b04d-a699a27338af" />
+<img width="1174" height="581" alt="7" src="https://github.com/user-attachments/assets/8a32697a-dacb-4613-ab9f-de962d8bf38a" />
 
 ---
 
@@ -94,4 +100,10 @@ This project demonstrates an end-to-end data analytics workflow—from raw data 
 ## 👤 Author
 
 **Raunak Ansari**
+
 Aspiring Data Analyst | Python | SQL | Power BI | Excel | Statistics
+
+- **LinkedIn**: (https://www.linkedin.com/in/raunakansari797)
+- **GMAIL**: (raunaka48@gmail.com)
+
+
